@@ -1584,3 +1584,21 @@ section { padding: var(--section-y) 0; }
 }
 .sample-mv::after { content: "↗"; font-size: 0.8em; }
 .sample-mv:hover, .sample-mv:focus-visible { border-bottom-color: var(--rose-deep); }
+
+/* 試聽區：到 YouTube 聽示範歌 */
+.samples-youtube {
+  margin: 28px 0 0;
+  text-align: center;
+}
+.samples-youtube .btn {
+  min-height: 48px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+@media (max-width: 380px) {
+  .samples-youtube .btn {
+    padding-inline: 1rem;
+    letter-spacing: 0.03em;
+  }
+}
