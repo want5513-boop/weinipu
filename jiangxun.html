@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES0PZV06WK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ES0PZV06WK');
+
+    document.addEventListener('click', function (event) {
+      var node = event.target;
+      var link = node && node.closest ? node.closest('a[href]') : null;
+      if (!link || !isLineAddLink(link)) return;
+      gtag('event', 'line_click', {
+        link_url: link.href,
+        page_path: location.pathname + location.search,
+        transport_type: 'beacon'
+      });
+    }, true);
+
+    function isLineAddLink(link) {
+      var raw = (link.getAttribute('href') || '').trim();
+      if (/^line:/i.test(raw)) return true;
+      var href = link.href || raw;
+      if (/^line:/i.test(href)) return true;
+      try {
+        var host = new URL(href, location.href).hostname.toLowerCase().replace(/\.$/, '');
+        return host === 'lin.ee' || host.endsWith('.lin.ee') || host === 'line.me' || host.endsWith('.line.me');
+      } catch (err) {
+        return false;
+      }
+    }
+  </script>
+  <title>江尋｜為你譜專屬歌手</title>
+  <meta name="description" content="江尋是為你譜以 AI 輔助創作的虛擬歌手，形象與演唱皆為 AI 生成。24 歲，害羞、有點傻氣、很溫暖的鄰家男生。">
+  <meta name="theme-color" content="#FBF6F1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://want5513-boop.github.io/weinipu/jiangxun.html">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="為你譜 Weinipu">
+  <meta property="og:title" content="江尋｜為你譜專屬歌手">
+  <meta property="og:description" content="江尋是為你譜以 AI 輔助創作的虛擬歌手，形象與演唱皆為 AI 生成。害羞、有點傻氣、很溫暖的鄰家男生。">
+  <meta property="og:url" content="https://want5513-boop.github.io/weinipu/jiangxun.html">
+  <meta property="og:image" content="https://want5513-boop.github.io/weinipu/assets/jiangxun-stage.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="江尋手持麥克風，站在燈光柔和的舞台上微笑。此形象為 AI 生成。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="江尋｜為你譜專屬歌手">
+  <meta name="twitter:description" content="江尋是為你譜以 AI 輔助創作的虛擬歌手，形象與演唱皆為 AI 生成。害羞、有點傻氣、很溫暖的鄰家男生。">
+  <meta name="twitter:image" content="https://want5513-boop.github.io/weinipu/assets/jiangxun-stage.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=20261217b">
+  <link rel="stylesheet" href="assets/style-rosegold.css?v=20261127a">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "江尋｜為你譜專屬歌手",
+    "url": "https://want5513-boop.github.io/weinipu/jiangxun.html",
+    "inLanguage": "zh-Hant",
+    "description": "江尋是為你譜以 AI 輔助創作的虛擬歌手，形象與演唱皆為 AI 生成。24 歲，害羞、有點傻氣、很溫暖的鄰家男生。",
+    "primaryImageOfPage": "https://want5513-boop.github.io/weinipu/assets/jiangxun-stage.jpg",
+    "isPartOf": {
+      "@id": "https://want5513-boop.github.io/weinipu/#website"
+    },
+    "about": {
+      "@type": "Person",
+      "name": "江尋",
+      "description": "為你譜以 AI 輔助創作的虛擬歌手。形象與演唱皆為 AI 生成。",
+      "image": "https://want5513-boop.github.io/weinipu/assets/jiangxun-portrait.jpg",
+      "affiliation": {
+        "@id": "https://want5513-boop.github.io/weinipu/#org"
+      }
+    }
+  }
+  </script>
+</head>
+<body class="theme-rosegold singer-page">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <picture>
+          <source type="image/webp" srcset="assets/weinipu_mark.webp">
+          <img src="assets/weinipu_mark.png" width="231" height="128" alt="為你譜">
+        </picture>
+        <span class="brand-text">
+          <span class="brand-name">為你譜</span>
+          <span class="brand-en">Composed For You</span>
+        </span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="網站選單">
+        <a href="index.html#samples">作品試聽</a>
+        <a href="index.html#plans">方案</a>
+        <a href="index.html#process">訂歌流程</a>
+        <a href="index.html#faq">常見問題</a>
+        <a href="jiangxun.html" aria-current="page">認識我們的專屬歌手 江尋</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-primary js-order-link" href="https://lin.ee/XaCESBb" target="_blank" rel="noopener noreferrer">我要訂一首歌</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="開啟選單">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="singer-hero" aria-labelledby="singer-title">
+      <div class="wrap">
+        <img class="singer-stage" src="assets/jiangxun-stage.jpg" width="1200" height="675" alt="江尋手持麥克風，站在燈光柔和的舞台上微笑。此形象為 AI 生成。" decoding="async">
+        <p class="singer-kicker">為你譜專屬歌手</p>
+        <h1 id="singer-title">江尋</h1>
+        <p class="singer-pron">ㄐㄧㄤ　ㄒㄩㄣˊ　·　24 歲</p>
+        <p class="hero-lead">害羞、有點傻氣、很溫暖的鄰家男生。<br><span class="wnp">為你譜</span>發掘、簽約、栽培的專屬歌手。</p>
+        <p class="singer-ai" role="note">江尋是為你譜以 AI 輔助創作的虛擬歌手，形象與演唱皆為 AI 生成。</p>
+        <div class="singer-actions">
+          <a class="btn btn-primary" href="https://www.youtube.com/@weinipu_songs" target="_blank" rel="noopener noreferrer">到 YouTube 聽江尋唱歌</a>
+          <a class="btn btn-ghost js-order-link" href="https://lin.ee/XaCESBb" target="_blank" rel="noopener noreferrer">我要訂一首歌</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="singer-story-title">
+      <div class="wrap singer-story">
+        <figure>
+          <img class="singer-portrait" src="assets/jiangxun-portrait.jpg" width="864" height="1152" alt="江尋的肖像：黑髮、米色針織毛衣，帶著淺淺的笑容。此形象為 AI 生成。" loading="lazy" decoding="async">
+        </figure>
+        <div>
+          <h2 id="singer-story-title">一句沒說完的話</h2>
+          <p>江尋一度想託<span class="wnp">為你譜</span>，把一句說不出口的話做成歌。試音的時候，我們聽到的不是一位客人，而是一把清澈、誠懇、還在尋找的聲音，於是請他留下來。</p>
+          <p>他還記得自己找過那些未完成的句子，所以現在願意替別人把話尋回來、唱完整。他仍有一點靦腆，但唱歌的時候會把心打開。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="singer-quotes-section" aria-labelledby="singer-quotes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="singer-quotes-title">江尋想對你說</h2>
+          <div class="flourish" aria-hidden="true"><span>♪</span></div>
+        </div>
+        <ul class="singer-quotes">
+          <li>
+            <blockquote class="singer-quote">
+              <p>我是江尋。你沒說完的那句，我想幫你唱完。</p>
+              <footer>江尋</footer>
+            </blockquote>
+          </li>
+          <li>
+            <blockquote class="singer-quote">
+              <p>有些話不好意思說出口，就讓我唱給你聽。</p>
+              <footer>江尋</footer>
+            </blockquote>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="closing" id="order" aria-labelledby="order-title">
+      <div class="wrap">
+        <h2 id="order-title">想把說不出口的話寫成歌？讓我們為你譜一首。</h2>
+        <p>加官方 LINE，把你們的故事告訴我們。</p>
+        <a class="btn btn-primary js-order-link" href="https://lin.ee/XaCESBb" target="_blank" rel="noopener noreferrer">我要訂一首歌</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-name"><span class="wnp">為你譜</span></p>
+      <p class="footer-en">Weinipu  ·  Composed For You</p>
+      <ul class="footer-links">
+        <li><a class="js-order-link" href="https://lin.ee/XaCESBb" target="_blank" rel="noopener noreferrer">官方 LINE</a></li>
+        <li><a href="https://www.instagram.com/weinipu_song/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.threads.net/@weinipu_song" target="_blank" rel="noopener noreferrer">Threads</a></li>
+        <li><a href="https://www.facebook.com/weinipu.song" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@weinipu_songs" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      </ul>
+      <p class="footer-privacy">我們只會把你提供的故事與資料，用在為你創作這首歌。<br>未經你同意，不會公開你們的故事或作品。</p>
+      <p class="footer-copy">© 2026 <span class="wnp">為你譜</span></p>
+    </div>
+  </footer>
+
+  <div class="sticky-cta">
+    <a class="btn btn-primary js-order-link" href="https://lin.ee/XaCESBb" target="_blank" rel="noopener noreferrer">我要訂一首歌</a>
+  </div>
+
+  <script src="assets/main.js?v=20261121a" defer></script>
+</body>
+</html>

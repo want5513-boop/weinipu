@@ -147,7 +147,11 @@ button, .btn { font-family: inherit; }
   letter-spacing: 0.04em;
 }
 
-.nav a:hover { color: var(--rose-deep); }
+.nav a { white-space: nowrap; }
+.nav a:hover,
+.nav a[aria-current="page"] { color: var(--rose-deep); }
+.header-cta { flex-shrink: 0; }
+.header-cta .btn { white-space: nowrap; }
 
 .header-cta { display: inline-flex; }
 
@@ -1601,4 +1605,261 @@ section { padding: var(--section-y) 0; }
     padding-inline: 1rem;
     letter-spacing: 0.03em;
   }
+}
+
+/* 專屬歌手江尋
+   -------------------------------------------------- */
+.singer-kicker {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  color: var(--gold-deep);
+}
+
+.singer-ai {
+  margin: 16px 0 0;
+  padding: 12px 16px;
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--rose-deep);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.75;
+  text-align: left;
+}
+
+.singer-band { background: var(--bg-warm); }
+
+.singer-band-card {
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  max-width: 880px;
+  margin-inline: auto;
+  padding: 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.singer-band-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 18%;
+  border-radius: var(--radius-sm);
+}
+
+.singer-band-copy { min-width: 0; }
+
+.singer-band-copy h2 {
+  margin: 0 0 10px;
+  text-align: left;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+}
+
+.singer-band-copy > p:not(.singer-ai) {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.singer-band-copy .btn {
+  margin-top: 18px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
+.singer-hero {
+  padding-top: 28px;
+  text-align: center;
+}
+
+.singer-stage {
+  width: min(960px, 100%);
+  margin: 0 auto 28px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.singer-hero h1 { margin-bottom: 8px; }
+
+.singer-pron {
+  margin: 0 0 16px;
+  color: var(--gold-deep);
+  font-family: "Noto Sans TC", "Noto Sans", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+}
+
+.singer-hero .hero-lead { margin-bottom: 18px; }
+
+.singer-hero .singer-ai {
+  max-width: 40em;
+  margin: 0 auto 28px;
+  text-align: left;
+}
+
+.singer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.singer-actions .btn {
+  min-height: 48px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
+.singer-story {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  max-width: 960px;
+}
+
+.singer-story figure { margin: 0; }
+
+.singer-portrait {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.singer-story h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(1.45rem, 2.6vw, 1.9rem);
+  line-height: 1.4;
+}
+
+.singer-story p {
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+}
+
+.singer-story p:last-child { margin-bottom: 0; }
+
+.singer-quotes-section { background: var(--bg-warm); }
+
+.singer-quotes {
+  display: grid;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.singer-quote {
+  margin: 0;
+  padding: 26px 24px 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.singer-quote p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 2.2vw, 1.28rem);
+  line-height: 1.85;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.singer-quote footer {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  color: var(--gold-deep);
+}
+
+.singer-page .closing h2 {
+  max-width: 14em;
+  margin-inline: auto;
+}
+
+@media (max-width: 1039px) {
+  .nav-toggle { display: inline-flex; }
+  .nav {
+    display: none;
+    position: absolute;
+    top: var(--header-h);
+    left: 0;
+    right: 0;
+    z-index: 30;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: rgba(251, 246, 241, 0.98);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+    padding: 8px 20px 16px;
+    box-shadow: 0 12px 24px rgba(90, 46, 52, 0.06);
+  }
+  .site-header.is-open .nav { display: flex; }
+  .nav a {
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--line);
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+  }
+  .nav a:last-child { border-bottom: 0; }
+}
+
+@media (max-width: 719px) {
+  .singer-hero { padding-top: 12px; padding-bottom: 28px; }
+  .singer-stage { margin-bottom: 16px; }
+  .singer-hero .hero-lead { margin-bottom: 12px; }
+  .singer-hero .singer-ai { margin-bottom: 16px; }
+  .singer-band-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 18px 16px 20px;
+    text-align: center;
+  }
+  .singer-band-card img {
+    width: min(148px, 44vw);
+    margin-inline: auto;
+  }
+  .singer-band-copy h2 { text-align: center; }
+  .singer-band-copy .singer-ai { text-align: left; }
+  .singer-story {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .singer-portrait {
+    width: min(260px, 72vw);
+    margin-inline: auto;
+  }
+  .singer-story h2,
+  .singer-story p { text-align: left; }
+  .singer-quote { padding: 20px 16px 16px; }
+}
+
+@media (max-width: 719px) and (max-height: 760px) {
+  .singer-hero { padding-top: 4px; padding-bottom: 8px; }
+  .singer-stage { margin-bottom: 8px; max-height: 142px; }
+  .singer-hero h1 { margin-bottom: 2px; }
+  .singer-pron { margin-bottom: 6px; }
+  .singer-hero .hero-lead { margin-bottom: 8px; }
+  .singer-hero .singer-ai { margin-bottom: 10px; padding-top: 8px; padding-bottom: 8px; }
 }
